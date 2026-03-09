@@ -1,0 +1,15 @@
+[project]
+name = "ml-unsupervised-learning-playbook"
+version = "0.1.0"
+description = "A hands-on playbook for exploring unsupervised learning algorithms"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "scikit-learn>=1.5",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "jupyterlab>=4.0",
+    "ipykernel>=6.29",
+]
